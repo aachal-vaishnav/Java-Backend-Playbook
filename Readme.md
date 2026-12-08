@@ -1,4 +1,3 @@
-````markdown
 # ☕ Java Backend Playbook
 
 A structured collection of my **Java and Backend Development learning journey**, featuring topic-wise code examples, practical implementations, and notes for learning and revision.
