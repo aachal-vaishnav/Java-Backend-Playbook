@@ -1,5 +1,3 @@
-
-
 \# ☕ Java Backend Playbook
 
 
@@ -144,14 +142,6 @@ Java-Backend-Playbook/
 
 └── README.md
 
-```
-
-
-
-\---
-
-
-
 \## 🎯 Learning Approach
 
 
@@ -243,6 +233,4 @@ Suggestions and feedback are always welcome!
 
 
 \*\*Happy Coding! ☕\*\*
-
-
 
