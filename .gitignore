@@ -1,13 +1,23 @@
-# IntelliJ
+
+# IntelliJ IDEA
 .idea/
 *.iml
 
 # Maven
 target/
 
+# Gradle
+build/
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
 # Logs
 *.log
 
-# OS
+# OS files
 .DS_Store
 Thumbs.db
