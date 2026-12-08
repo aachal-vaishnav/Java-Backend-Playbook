@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="dev" class="project.Developer" autowire="byName">
+   <!--  <property name="computer" ref="lap"/>
+         OR
+         <constructor-arg index="0" ref="desk"/> -->
+    </bean>
+
+    <bean id="computer" class="project.Laptop" primary="true">
+    </bean>
+
+    <bean id="desk" class="project.Desktop">
+    </bean>
+
+</beans>
+
+
+
+        <!-- bean definitions here
+        <bean id="lap" class="project.Laptop"> </bean>
+        <bean id="dev" class="project.Developer">
+            <property name="age" value="12" />
+            <property name="laptop" ref="lap"/>
+            <constructor-arg index="0" value="14"/>
+            <constructor-arg index="1" value="122343"/>
+            <constructor-arg ref="lap"/>
+        </bean>
+        -->
