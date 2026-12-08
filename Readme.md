@@ -112,6 +112,3 @@ Suggestions and feedback are always welcome\!
 Happy Coding\! ☕
 
 ````
-
-**Ab structure ke baad ` ``` ` properly close ho raha hai**, toh GitHub par Learning Approach, Technologies & Tools, Purpose aur Note sab alag-alag headings mein render honge.
-````
